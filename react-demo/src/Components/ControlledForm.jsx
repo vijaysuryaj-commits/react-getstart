@@ -43,7 +43,7 @@ function ControlledForm(){
             alert("name cannot have numbers");
         else if(formData.age<18)
             alert("you are too young");
-        else if(formData.phoneNo.length<10)
+        else if(formData.phoneNo.length<10 || formData.phoneNo.length>10)
             alert("Please enter valid phone number!")
         else {
             alert("Form submitted successfully!")

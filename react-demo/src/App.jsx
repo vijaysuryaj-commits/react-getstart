@@ -1,7 +1,7 @@
-import React from "react";
+// import React from "react";
 // import UserGreet from "./Class-component-examples/UserGreet";
-import ListRendering from "./Class-component-examples/ListRendering";
-import Fragments from "./Class-component-examples/Fragments";
+// import ListRendering from "./Class-component-examples/ListRendering";
+// import Fragments from "./Class-component-examples/Fragments";
 // import ControlledForm from "./Components/ControlledForm";
 // import Greet from "./Class-state-examples/Greet";
 // import Welcome from "./Function-useState_examples/Welcome";
@@ -136,13 +136,139 @@ import Fragments from "./Class-component-examples/Fragments";
 // import Table from "./Class-component-examples/Table";
 // import PureComp from "./Class-component-examples/PureComponent";
 // import RegularComponent from "./Class-component-examples/RegularComponent";
-import ParentComponent from "./Class-component-examples/ParentComponent";
+// import ParentComponent from "./Class-component-examples/ParentComponent";
+// function App() {
+//   return (
+//     <div>
+//       {/* <Fragments /> */}
+//       {/* <Table /> */}
+//       <ParentComponent />
+//     </div>
+//   )
+// }
+
+// export default App
+// import React from 'react'
+// import ControlledForm from "./Components/ControlledForm";
+
+// function App() {
+//   return (
+//     <div>
+//       <ControlledForm />
+//     </div>
+//   )
+// }
+
+// export default App
+
+// import React from 'react'
+// // import UseEffect from './Hooks/UseEffect'
+// import Timer from './Hooks/CountDown'
+// function App() {
+//   return (
+//     <>
+//     {/* <UseEffect /> */}
+//     <Timer />
+//     </>
+//   )
+// }
+
+// export default App
+
+// import React from 'react'
+// import StateEx from './Hooks/StateEx'
+
+// function App() {
+//   return (
+//     <div>
+//       <StateEx />
+//     </div>
+//   )
+// }
+
+// export default App
+
+// import React from 'react'
+// import StateArray from './Hooks/StateArray'
+
+// function App() {
+//   return (
+//     <div>
+//       <StateArray />
+//     </div>
+//   )
+// }
+
+// export default App
+
+// import React from 'react'
+// import EffectExample from './Hooks/EffectExample'
+// import MouseEventHooks from './Hooks/MouseEventHooks'
+
+// function App() {
+//   return (
+//     <div>
+//       {/* <EffectExample /> */}
+//       <MouseEventHooks />
+//     </div>
+//   )
+// }
+
+// export default App
+
+// import React from 'react'
+// import MouseContainer from './Hooks/MouseContainer'
+
+// function App() {
+//   return (
+//     <div>
+//       <MouseContainer />
+//     </div>
+//   )
+// }
+
+// export default App
+
+// import React from 'react'
+// import DataFetching from './Hooks/DataFetching'
+
+// function App() {
+//   return (
+//     <div>
+//       <DataFetching />
+//     </div>
+//   )
+// }
+
+// export default App
+
+// import React from 'react'
+// import UseRefExample from './Hooks/UseRefExample'
+// import ClassTimer from './Hooks/ClassTimer'
+// import FunctionTimer from './Hooks/FunctionTimer'
+
+// function App() {
+//   return (
+//     <div>
+//       {/* <UseRefExample /> */}
+//       {/* <ClassTimer /> */}
+//       <FunctionTimer />
+//     </div>
+//   )
+// }
+
+// export default App
+
+
+import React from 'react'
+import DocTitleOne from './Hooks/DocTitleOne'
+import DocTitleTwo from './Hooks/DocTitleTwo'
+
 function App() {
   return (
     <div>
-      {/* <Fragments /> */}
-      {/* <Table /> */}
-      <ParentComponent />
+      <DocTitleOne />
+      <DocTitleTwo />
     </div>
   )
 }
