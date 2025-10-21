@@ -73,5 +73,5 @@ useRef -> directly access DOM nodes or store reference to any mutable variables/
 
 custom hooks -> start with use because of naming coventions and for linters to understand
                 ->write repeating code(logic ) in the custom hooks and export it
-                ->and import it in the component and use it 
+                ->and import it in the component and use it
                 ->can pass props and state variables to the custom hooks and also we can call other hooks inside the custom hook
