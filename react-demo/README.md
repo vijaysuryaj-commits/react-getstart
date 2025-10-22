@@ -75,3 +75,5 @@ custom hooks -> start with use because of naming coventions and for linters to u
                 ->write repeating code(logic ) in the custom hooks and export it
                 ->and import it in the component and use it
                 ->can pass props and state variables to the custom hooks and also we can call other hooks inside the custom hook
+
+so if i use 2 state variables here called state1 and state2 and i send state1to custom hook but if i change only the state2 what happens here -> refer

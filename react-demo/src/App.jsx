@@ -260,15 +260,28 @@
 // export default App
 
 
+// import React from 'react'
+// import DocTitleOne from './Hooks/DocTitleOne'
+// import DocTitleTwo from './Hooks/DocTitleTwo'
+
+// function App() {
+//   return (
+//     <div>
+//       <DocTitleOne />
+//       <DocTitleTwo />
+//     </div>
+//   )
+// }
+
+// export default App
+
 import React from 'react'
-import DocTitleOne from './Hooks/DocTitleOne'
-import DocTitleTwo from './Hooks/DocTitleTwo'
+import Parent from './Lifiting state example/Parent'
 
 function App() {
   return (
     <div>
-      <DocTitleOne />
-      <DocTitleTwo />
+      <Parent />
     </div>
   )
 }
